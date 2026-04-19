@@ -1,0 +1,48 @@
+# Rust build artifacts
+/target/
+/target_*/
+/target_codex*/
+/target_local/
+
+# Runtime generated uploads (voice files, etc.)
+/uploads/**
+!/uploads/.gitkeep
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.jks
+*.secret
+/secrets/
+/.secrets/
+
+# Logs and local caches
+*.log
+*.tmp
+*.pid
+/logs/
+/cache/
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local tools / binaries (do not push to GitHub)
+/tools/ffmpeg/bin/
+/tools/**/*.exe
+
+# Project-local
+/interface/
+/integration/
+/logic/
+/ai/integrations/
+/ai/
+/analitics/
